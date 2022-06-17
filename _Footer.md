@@ -1,1 +1,1 @@
-Designed by Praveen G
+Designed with React Framework
